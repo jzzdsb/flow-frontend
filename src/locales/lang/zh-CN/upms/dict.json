@@ -1,0 +1,17 @@
+{
+  "createTime": "创建时间",
+  "id": "编号",
+  "remarks": "备注信息",
+  "type": "类型",
+  "updateTime": "更新时间",
+  "keyValueList": "键值列表",
+  "typeKeyValueList": "键值列表，所属类型：",
+  "confirmDeletion": "是否确认删除?",
+  "warning": "警告",
+  "dataValue": "数据值",
+  "enterDataValue": "请输入数据值",
+  "tagName": "标签名",
+  "enterTagName": "请输入标签名",
+  "enterSorting": "请输入排序",
+  "description": "描述"
+}

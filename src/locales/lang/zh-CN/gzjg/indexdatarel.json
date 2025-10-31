@@ -1,0 +1,7 @@
+{
+  "parentId": "父数据ID",
+  "childId": "子数据ID",
+  "relType": "关系类型",
+  "relDesc": "关系描述",
+  "tenantId": "租户ID"
+}

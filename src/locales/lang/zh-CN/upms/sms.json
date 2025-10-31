@@ -1,0 +1,12 @@
+{
+  "signatureName": "签名名称",
+  "selectSignatureName": "请选择签名名称",
+  "mallName": "商城",
+  "template": "模板",
+  "selectTemplateID": "请选择模板ID",
+  "registrationVerificationCode": "注册验证码",
+  "mobilePhoneNumber": "手机号码",
+  "enterMobilePhoneNumber": "请输入手机号码",
+  "templateActualValue": "模板实际值",
+  "actualValueJsonFormat": "短信模板变量对应的实际值，JSON格式"
+}

@@ -1,0 +1,14 @@
+{
+  "notChatAccount": "当前用户不是客服账号",
+  "chat": "客服聊天",
+  "connectFail": "连接失败",
+  "reconnect": "立即重连",
+  "inputSearch": "输入昵称搜索",
+  "pinned": "置顶",
+  "unpinned": "取消置顶",
+  "inputContent": "输入文字内容",
+  "send": "发送",
+  "sending": "正在发送中",
+  "商品": "商品",
+  "订单": "订单"
+}

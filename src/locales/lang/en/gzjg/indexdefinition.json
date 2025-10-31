@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"indexCode": "Index Code",
+"indexName": "Index Name",
+"dataType": "Data Type",
+"fieldDef": "Field Def",
+"formConfig": "Form Config",
+"categoryTreeIds": "Category Tree Ids",
+"orgRel": "Org Rel",
+"dataFrom": "Data From",
+"dataFromDetail": "Data From Detail",
+"version": "Version",
+"status": "Status",
+"tenantId": "Tenant Id",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time"
+}

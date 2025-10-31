@@ -1,0 +1,16 @@
+{
+  "id": "主键",
+  "todoCode": "待办编号",
+  "systemCode": "来源系统编码",
+  "systemName": "来源系统名称",
+  "title": "待办标题",
+  "content": "待办内容",
+  "priority": "优先级",
+  "status": "状态",
+  "todoAssignee": "处理人",
+  "expireTime": "截止时间",
+  "createId": "创建人",
+  "updateId": "最后修改人",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间"
+}

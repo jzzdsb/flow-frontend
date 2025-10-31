@@ -1,0 +1,15 @@
+{
+  "id": "PK",
+  "delFlag": "逻辑删除标记",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "associationId": "关联id",
+  "name": "文件名",
+  "path": "文件路径",
+  "type": "文件类型",
+  "sizes": "文件大小",
+  "systemName": "系统名称",
+  "remark": "备注",
+  "createId": "创建人",
+  "updateId": "最后修改人"
+}

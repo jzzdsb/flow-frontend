@@ -1,0 +1,13 @@
+{
+  "author": "Author",
+  "createId": "Create Id",
+  "createTime": "Create Time",
+  "genKey": "Gen Key",
+  "id": "ID",
+  "moduleName": "Module Name",
+  "packageName": "Package Name",
+  "tableComment": "Table Comment",
+  "tableName": "Table Name",
+  "tablePrefix": "Table Prefix",
+  "updateTime": "Update Time"
+}

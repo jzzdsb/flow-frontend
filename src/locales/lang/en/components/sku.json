@@ -1,0 +1,23 @@
+{
+  "addSpec": "Add specs",
+  "addSpecValue": "Add specification value",
+  "batchSetting": "Batch settings",
+  "confirm": "confirm",
+  "costPrice": "Cost price (RMB)",
+  "enable": "Whether to enable",
+  "enterFirstCommission": "Please enter the first level rebate",
+  "enterSecondCommission": "Please enter the second level rebate",
+  "enterSpec": "Please enter specifications",
+  "enterSpecValue": "Please enter the specification value",
+  "firstCommission": "Level-1 rebate",
+  "itemSKU": "Product SKU",
+  "itemSpec": "Product specifications",
+  "marketPrice": "Market price (RMB)",
+  "pieces": "strip",
+  "secondCommission": "Level-2 rebate",
+  "sellingPrice": "Sales price (RMB)",
+  "skuCode": "sku encoding",
+  "stock": "in stock",
+  "volume": "Volume (m³)",
+  "weight": "Weight(kg)"
+}

@@ -1,0 +1,14 @@
+{
+"id": "Id",
+"messageCode": "Message Code",
+"messageTitle": "Message Title",
+"messageContent": "Message Content",
+"messageProcessor": "Message Processor",
+"messageType": "Message Type",
+"status": "Status",
+"url": "Url",
+"createTime": "Create Time",
+"updateTime": "Update Time",
+"createId": "Create Id",
+"updateId": "Update Id"
+}

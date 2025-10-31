@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"planCode": "Plan Code",
+"planName": "Plan Name",
+"companyId": "Company Id",
+"customerId": "Customer Id",
+"visitType": "Visit Type",
+"visitPurpose": "Visit Purpose",
+"plannedDate": "Planned Date",
+"ownerUserId": "Owner User Id",
+"priorityLevel": "Priority Level",
+"status": "Status",
+"description": "Description",
+"creatorId": "Creator Id",
+"createTime": "Create Time",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"remark": "Remark"
+}

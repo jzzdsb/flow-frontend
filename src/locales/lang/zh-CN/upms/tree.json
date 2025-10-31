@@ -1,0 +1,15 @@
+{
+  "id": "主键ID",
+  "parentId": "父级分类",
+  "value": "数据值",
+  "label": "标签名",
+  "type": "类别",
+  "sort": "排序号",
+  "remark": "备注",
+  "createId": "创建人",
+  "createTime": "创建时间",
+  "updateId": "修改人",
+  "updateTime": "修改时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户编号"
+}

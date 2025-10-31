@@ -1,0 +1,18 @@
+{
+"id": "Id",
+"year": "Year",
+"belongFirstGroup": "Belong First Group",
+"position": "Position",
+"trainingCostBudget": "Training Cost Budget",
+"businessEntertainmentExpenses": "Business Entertainment Expenses",
+"communicationExpenses": "Communication Expenses",
+"travelExpenses": "Travel Expenses",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag",
+"enterpriseId": "Enterprise Id"
+}

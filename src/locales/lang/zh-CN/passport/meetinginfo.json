@@ -1,0 +1,19 @@
+{
+  "id": "主键",
+  "meetingCode": "会议编号",
+  "systemCode": "来源系统编码",
+  "systemName": "来源系统名称",
+  "title": "会议标题",
+  "content": "会议内容",
+  "priority": "优先级",
+  "meetingType": "会议类型",
+  "startDate": "会议日期",
+  "startTime": "开始时间",
+  "endTime": "结束时间",
+  "location": "会议地点",
+  "onlineUrl": "线上会议链接",
+  "roomCode": "会议室编码",
+  "status": "状态",
+  "createTime": "创建时间",
+  "updateTime": "更新时间"
+}

@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"meetingCode": "Meeting Code",
+"systemCode": "System Code",
+"systemName": "System Name",
+"title": "Title",
+"content": "Content",
+"priority": "Priority",
+"meetingType": "Meeting Type",
+"startDate": "Start Date",
+"startTime": "Start Time",
+"endTime": "End Time",
+"location": "Location",
+"onlineUrl": "Online Url",
+"roomCode": "Room Code",
+"status": "Status",
+"createTime": "Create Time",
+"updateTime": "Update Time"
+}

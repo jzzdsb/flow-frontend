@@ -1,0 +1,16 @@
+{
+  "address": "地址信息",
+  "createBy": "登录者",
+  "createId": "登录者ID",
+  "createTime": "创建时间",
+  "exception": "异常信息",
+  "grantType": "登录方式",
+  "id": "ID",
+  "params": "操作提交的数据",
+  "remoteAddr": "IP地址",
+  "requestUri": "请求URI",
+  "tenantId": "所属租户",
+  "type": "日志类型（0：正常；9：异常）",
+  "updateTime": "更新时间",
+  "userAgent": "用户代理"
+}

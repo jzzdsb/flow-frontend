@@ -1,0 +1,21 @@
+{
+"id": "Id",
+"customerName": "Customer Name",
+"gender": "Gender",
+"phone": "Phone",
+"wechat": "Wechat",
+"email": "Email",
+"address": "Address",
+"companyId": "Company Id",
+"department": "Department",
+"position": "Position",
+"customerType": "Customer Type",
+"customerLevel": "Customer Level",
+"ownerUserId": "Owner User Id",
+"remark": "Remark",
+"creatorId": "Creator Id",
+"createTime": "Create Time",
+"updaterId": "Updater Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag"
+}

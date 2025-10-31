@@ -1,0 +1,12 @@
+{
+  "createTime": "创建时间",
+  "description": "描述",
+  "dictId": "字典ID",
+  "id": "编号",
+  "label": "标签名",
+  "remarks": "备注信息",
+  "sort": "排序（升序）",
+  "type": "类型",
+  "updateTime": "更新时间",
+  "value": "数据值"
+}

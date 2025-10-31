@@ -1,0 +1,23 @@
+{
+"id": "Id",
+"companyId": "Company Id",
+"customerId": "Customer Id",
+"contactId": "Contact Id",
+"feedbackContent": "Feedback Content",
+"status": "Status",
+"contactPosition": "Contact Position",
+"contactPhone": "Contact Phone",
+"customerLevel": "Customer Level",
+"visitTime": "Visit Time",
+"businessInvolved": "Business Involved",
+"departmentInvolved": "Department Involved",
+"visitStaff": "Visit Staff",
+"trackingSituation": "Tracking Situation",
+"closedLoop": "Closed Loop",
+"remark": "Remark",
+"delFlag": "Del Flag",
+"creatorId": "Creator Id",
+"createTime": "Create Time",
+"updaterId": "Updater Id",
+"updateTime": "Update Time"
+}

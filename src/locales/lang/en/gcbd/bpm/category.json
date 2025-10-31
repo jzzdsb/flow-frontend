@@ -1,0 +1,14 @@
+{
+"id": "Id",
+"name": "Name",
+"code": "Code",
+"description": "Description",
+"status": "Status",
+"sort": "Sort",
+"creator": "Creator",
+"createTime": "Create Time",
+"updater": "Updater",
+"updateTime": "Update Time",
+"deleted": "Deleted",
+"tenantId": "Tenant Id"
+}

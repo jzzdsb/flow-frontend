@@ -1,0 +1,17 @@
+{
+  "id": "Id",
+  "creatorId": "Creator Id",
+  "createTime": "Create Time",
+  "updaterId": "Updater Id",
+  "updateTime": "Update Time",
+  "delFlag": "Del Flag",
+  "remark": "Remark",
+  "pmPreProjectId": "Pm Pre Project Id",
+  "specialControl": "Special Control",
+  "estimatedInvestment": "Estimated Investment",
+  "justification": "Justification",
+  "approvalStatus": "Approval Status",
+  "submitTime": "Submit Time",
+  "approvalTime": "Approval Time",
+  "organId": "Organ Id"
+}

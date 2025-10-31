@@ -1,0 +1,17 @@
+{
+  "id": "id",
+  "firstGroup": "一级集团",
+  "name": "培训名称",
+  "position": "职务",
+  "person": "参与培训人员",
+  "cost": "产生费用(元)",
+  "startTime": "培训开始时间",
+  "endTime": "培训结束时间",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户",
+  "delFlag": "删除标识  0 正常 1 删除"
+}

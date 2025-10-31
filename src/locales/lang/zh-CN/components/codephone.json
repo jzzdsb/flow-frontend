@@ -1,0 +1,10 @@
+{
+  "enterPhoneNumber": "请输入手机号码",
+  "enterVerificationCode": "请输入验证码",
+  "login": "登录",
+  "sendVerificationCode": "发送验证码",
+  "resendAfterTime": "%{time}秒后可重发",
+  "enter4DigitCode": "请输入4位数的验证码",
+  "enterCorrectPhoneNumber": "请输入正确的手机号",
+  "verificationCodeSent": "验证码发送成功"
+}

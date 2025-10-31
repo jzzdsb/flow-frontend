@@ -1,0 +1,12 @@
+{
+  "actualValueJsonFormat": "The actual value corresponding to the SMS template variable, JSON format",
+  "enterMobilePhoneNumber": "Please enter the phone number",
+  "mallName": "Mall",
+  "mobilePhoneNumber": "phone number",
+  "registrationVerificationCode": "Registration verification code",
+  "selectSignatureName": "Please select a signature name",
+  "selectTemplateID": "Please select a template ID",
+  "signatureName": "Signature name",
+  "template": "template",
+  "templateActualValue": "template actual value"
+}

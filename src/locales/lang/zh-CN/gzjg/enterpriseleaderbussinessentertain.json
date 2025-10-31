@@ -1,0 +1,21 @@
+{
+  "id": "id",
+  "firstGroup": "一级集团",
+  "belongEnterprise": "所属企业",
+  "enterpriseLeader": "企业负责人姓名",
+  "position": "职位",
+  "entertainTime": "招待时间",
+  "entertainPeopleNumber": "招待人数",
+  "costMoney": "花费金额",
+  "entertainPeople": "招待人员",
+  "entertainAddress": "招待地点",
+  "togetherPeople": "陪餐人员",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户",
+  "delFlag": "删除标识  0 正常 1 删除",
+  "enterpriseId": "企业id"
+}

@@ -1,0 +1,10 @@
+{
+  "createTime": "创建时间",
+  "id": "主键",
+  "name": "名称",
+  "password": "密码",
+  "tenantId": "租户ID",
+  "updateTime": "更新",
+  "url": "Url",
+  "username": "用户名"
+}

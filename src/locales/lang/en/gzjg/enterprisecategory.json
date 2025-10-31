@@ -1,0 +1,14 @@
+{
+"id": "Id",
+"year": "Year",
+"enterpriseCategory": "Enterprise Category",
+"enterpriseName": "Enterprise Name",
+"sort": "Sort",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"deleted": "Deleted",
+"tenantId": "Tenant Id"
+}

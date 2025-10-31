@@ -1,0 +1,16 @@
+{
+"id": "Id",
+"dataId": "Data Id",
+"itemName": "Item Name",
+"profitTotalEffect": "Profit Total Effect",
+"economyAddEffect": "Economy Add Effect",
+"assessmentDepartment": "Assessment Department",
+"reason": "Reason",
+"url": "Url",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

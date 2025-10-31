@@ -1,0 +1,229 @@
+// 导入设计令牌
+@use "design-tokens";
+
+// 导入现代化样式
+@use "modern-layout";
+@use "modern-components";
+@use "animations";
+
+// 原有样式
+@use "theme";
+@use "transition";
+@use "sidebar";
+@use "dark";
+@use "avue";
+@use "joolun";
+@use "sidebarpro";
+
+/* 全局字体优化 */
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--gray-800);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--gray-50);
+}
+
+/* 标题样式优化 */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-tight);
+  color: var(--gray-900);
+  margin: 0;
+}
+
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl); }
+h5 { font-size: var(--text-lg); }
+h6 { font-size: var(--text-base); }
+
+/* 链接样式 */
+a {
+  color: var(--primary-600);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+
+  &:hover {
+    color: var(--primary-700);
+    text-decoration: underline;
+  }
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-100);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: var(--radius-full);
+  transition: background var(--transition-fast);
+
+  &:hover {
+    background: var(--gray-400);
+  }
+}
+
+/* 选择文本样式 */
+::selection {
+  background: var(--primary-200);
+  color: var(--primary-800);
+}
+
+/* 工具类 */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.font-light { font-weight: var(--font-light); }
+.font-normal { font-weight: var(--font-normal); }
+.font-medium { font-weight: var(--font-medium); }
+.font-semibold { font-weight: var(--font-semibold); }
+.font-bold { font-weight: var(--font-bold); }
+
+.text-xs { font-size: var(--text-xs); }
+.text-sm { font-size: var(--text-sm); }
+.text-base { font-size: var(--text-base); }
+.text-lg { font-size: var(--text-lg); }
+.text-xl { font-size: var(--text-xl); }
+.text-2xl { font-size: var(--text-2xl); }
+.text-3xl { font-size: var(--text-3xl); }
+
+.rounded-sm { border-radius: var(--radius-sm); }
+.rounded { border-radius: var(--radius-md); }
+.rounded-lg { border-radius: var(--radius-lg); }
+.rounded-xl { border-radius: var(--radius-xl); }
+.rounded-2xl { border-radius: var(--radius-2xl); }
+.rounded-full { border-radius: var(--radius-full); }
+
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+.shadow-xl { box-shadow: var(--shadow-xl); }
+.shadow-2xl { box-shadow: var(--shadow-2xl); }
+
+/* 响应式工具类 */
+@media (max-width: 640px) {
+  .sm\:hidden { display: none; }
+  .sm\:block { display: block; }
+}
+
+@media (max-width: 768px) {
+  .md\:hidden { display: none; }
+  .md\:block { display: block; }
+}
+
+@media (max-width: 1024px) {
+  .lg\:hidden { display: none; }
+  .lg\:block { display: block; }
+}
+
+/* 自定义全局 CssVar */
+:root {
+  /* 左侧菜单展开、收起动画时长 */
+  --pure-transition-duration: var(--transition-normal);
+
+  /* 常用border-color 需要时可取用 */
+  --pure-border-color: var(--gray-200);
+
+  /* switch关闭状态下的color 需要时可取用 */
+  --pure-switch-off-color: var(--gray-400);
+}
+
+/* 灰色模式 */
+.html-grey {
+  filter: grayscale(100%);
+}
+
+/* 色弱模式 */
+.html-weakness {
+  filter: invert(80%);
+}
+
+/* 对话框美化 */
+.bg-custom-dialog {
+  @extend .modern-card;
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+  max-height: calc(100% - 200px);
+
+  .el-dialog__header {
+    padding: var(--space-4) var(--space-8) var(--space-4) var(--space-4) !important;
+    border-bottom: 1px solid var(--gray-200);
+    background: linear-gradient(135deg, var(--gray-50) 0%, var(--primary-50) 100%);
+  }
+
+  .el-dialog__body {
+    flex: 1;
+    padding: var(--space-5) var(--space-5) var(--space-16);
+    overflow-y: auto;
+
+    .bg-custom-dialog-footer {
+      z-index: 2;
+      display: block;
+      padding: var(--space-3) var(--space-4);
+      box-sizing: border-box;
+      border-top: 1px solid var(--gray-200);
+      width: 100%;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      background: white;
+      text-align: right;
+    }
+  }
+}
+
+/* 工具类 */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.w-240 {
+  width: 240px;
+}
+
+.w-100px {
+  width: 100px;
+}
+
+.ml-20 {
+  margin-left: 20px;
+}
+
+.mr-20 {
+  margin-right: 20px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+/* 响应式工具类 */
+@media (max-width: 768px) {
+  .mobile-hidden {
+    display: none !important;
+  }
+
+  .mobile-full {
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .desktop-hidden {
+    display: none !important;
+  }
+}

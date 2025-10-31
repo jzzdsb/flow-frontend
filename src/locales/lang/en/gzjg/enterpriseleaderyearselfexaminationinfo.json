@@ -1,0 +1,12 @@
+{
+"id": "Id",
+"year": "Year",
+"firstGroup": "First Group",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag"
+}

@@ -1,0 +1,16 @@
+{
+"id": "Id",
+"warningLevel": "Warning Level",
+"warningCategory": "Warning Category",
+"warningContent": "Warning Content",
+"warningDetail": "Warning Detail",
+"warningCode": "Warning Code",
+"status": "Status",
+"priorityLevel": "Priority Level",
+"delFlag": "Del Flag",
+"createId": "Create Id",
+"updateId": "Update Id",
+"createTime": "Create Time",
+"updateTime": "Update Time",
+"warningAnalyse": "Warning Analyse"
+}

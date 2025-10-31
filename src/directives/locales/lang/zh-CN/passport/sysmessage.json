@@ -1,0 +1,12 @@
+{
+  "id": "主键",
+  "messageCode": "消息编号",
+  "messageTitle": "消息标题",
+  "messageContent": "消息详情",
+  "messageType": "消息类型",
+  "status": "当前状态",
+  "updateTime": "更新时间",
+  "createTime": "创建时间",
+  "createId": "创建人",
+  "updateId": "修改人"
+}

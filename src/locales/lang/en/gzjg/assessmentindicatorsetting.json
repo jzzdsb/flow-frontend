@@ -1,0 +1,14 @@
+{
+"id": "Id",
+"year": "Year",
+"name": "Name",
+"sort": "Sort",
+"parentId": "Parent Id",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

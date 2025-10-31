@@ -1,0 +1,16 @@
+{
+  "address": "Address",
+  "createBy": "Create By",
+  "createId": "Create Id",
+  "createTime": "Create Time",
+  "exception": "Exception",
+  "grantType": "Grant Type",
+  "id": "ID",
+  "params": "Params",
+  "remoteAddr": "Remote Addr",
+  "requestUri": "Request Uri",
+  "tenantId": "Tenant Id",
+  "type": "Type",
+  "updateTime": "Update Time",
+  "userAgent": "User Agent"
+}

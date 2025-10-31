@@ -1,0 +1,14 @@
+{
+  "id": "id",
+  "year": "年度",
+  "enterpriseCategory": "企业类别",
+  "enterpriseName": "企业名称",
+  "sort": "排序",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "更新者",
+  "updateTime": "更新时间",
+  "deleted": "是否删除",
+  "tenantId": "租户编号"
+}

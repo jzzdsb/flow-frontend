@@ -1,0 +1,13 @@
+{
+  "id": "Id",
+  "messageCode": "Message Code",
+  "messageTitle": "Message Title",
+  "messageContent": "Message Content",
+  "messageType": "Message Type",
+  "fileId": "Files",
+  "status": "Status",
+  "updateTime": "Update Time",
+  "createTime": "Create Time",
+  "createId": "Create Id",
+  "updateId": "Update Id"
+}

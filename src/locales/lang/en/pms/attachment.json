@@ -1,0 +1,15 @@
+{
+  "id": "Id",
+  "createId": "Create Id",
+  "createTime": "Create Time",
+  "updateId": "Update Id",
+  "updateTime": "Update Time",
+  "delFlag": "Del Flag",
+  "remark": "Remark",
+  "entityId": "Entity Id",
+  "type": "Type",
+  "fileName": "File Name",
+  "fileUrl": "File Url",
+  "fileSize": "File Size",
+  "uploadTime": "Upload Time"
+}

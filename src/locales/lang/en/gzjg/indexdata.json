@@ -1,0 +1,9 @@
+{
+  "id": "Id",
+  "indexId": "Index Id",
+  "organId": "Organ Id",
+  "term": "Term",
+  "value": "Value",
+  "version": "Version",
+  "tenantId": "Tenant Id"
+}

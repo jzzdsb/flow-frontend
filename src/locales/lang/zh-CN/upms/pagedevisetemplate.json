@@ -1,0 +1,11 @@
+{
+  "id": "PK",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间",
+  "pageType": "页面类型，存各个页面的路径",
+  "pageName": "页面名字，分享时用到",
+  "pageComponent": "页面内容",
+  "clientType": "应用类型（mobile、pc）",
+  "pageImg": "页面图片，分享时用到",
+  "pageDesc": "页面描述，分享时用到"
+}

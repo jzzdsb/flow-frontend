@@ -1,0 +1,13 @@
+{
+  "id": "id",
+  "year": "年度",
+  "industryWide": "企业规模",
+  "industryName": "行业名称",
+  "enterpriseName": "企业名称",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "更新者",
+  "updateTime": "更新时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户编号"
+}

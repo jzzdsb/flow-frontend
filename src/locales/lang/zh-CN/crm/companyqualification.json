@@ -1,0 +1,20 @@
+{
+  "id": "主键ID",
+  "companyId": "公司",
+  "serialNumber": "序号/编号",
+  "qualificationName": "资质名称",
+  "qualificationType": "资质类型",
+  "issuingAuthority": "授予单位/颁发机构",
+  "issueDate": "授予日期/颁发日期",
+  "validUntil": "有效期至",
+  "certificateNumber": "证书编号",
+  "qualificationLevel": "资质等级",
+  "businessScope": "经营范围/业务范围",
+  "remarks": "备注",
+  "status": "状态",
+  "delFlag": "是否删除",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "creatorId": "创建者ID",
+  "updaterId": "更新者ID"
+}

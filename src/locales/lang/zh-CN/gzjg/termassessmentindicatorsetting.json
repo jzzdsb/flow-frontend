@@ -1,0 +1,16 @@
+{
+  "id": "主键ID",
+  "year": "考核年份",
+  "termId": "考核任期",
+  "termName": "考核任期",
+  "name": "指标名称",
+  "sort": "排序",
+  "parentId": "指标类型",
+  "remark": "备注信息",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户id"
+}

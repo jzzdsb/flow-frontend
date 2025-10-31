@@ -1,0 +1,12 @@
+{
+"id": "Id",
+"name": "Name",
+"status": "Status",
+"expression": "Expression",
+"creator": "Creator",
+"createTime": "Create Time",
+"updater": "Updater",
+"updateTime": "Update Time",
+"deleted": "Deleted",
+"tenantId": "Tenant Id"
+}

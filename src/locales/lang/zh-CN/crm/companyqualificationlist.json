@@ -1,0 +1,15 @@
+{
+  "id": "主键ID",
+  "qualificationName": "资质名称",
+  "qualificationType": "资质类型",
+  "issuingAuthority": "授予单位",
+  "issueDate": "授予日期",
+  "validUntil": "有效期至",
+  "remarks": "备注",
+  "status": "状态",
+  "delFlag": "是否删除",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "creatorId": "创建人ID",
+  "updaterId": "更新人ID"
+}

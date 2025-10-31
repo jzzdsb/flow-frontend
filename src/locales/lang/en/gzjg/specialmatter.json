@@ -1,0 +1,15 @@
+{
+"id": "Id",
+"year": "Year",
+"name": "Name",
+"content": "Content",
+"assessService": "Assess Service",
+"assessCriteria": "Assess Criteria",
+"sort": "Sort",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

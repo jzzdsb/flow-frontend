@@ -1,0 +1,6 @@
+{
+  "createTime": "创建时间",
+  "menuId": "菜单ID",
+  "roleId": "角色ID",
+  "tenantId": "所属租户"
+}

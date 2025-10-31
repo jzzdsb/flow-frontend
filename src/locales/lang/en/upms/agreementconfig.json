@@ -1,0 +1,10 @@
+{
+  "id": "Id",
+  "tenantId": "Tenant Id",
+  "delFlag": "Del Flag",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "agreementType": "Agreement Type",
+  "agreementName": "Agreement Name",
+  "agreementContent": "Agreement Content"
+}

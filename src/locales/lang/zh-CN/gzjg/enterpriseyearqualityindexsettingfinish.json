@@ -1,0 +1,19 @@
+{
+  "id": "id",
+  "indexId": "质量效益指标数据id",
+  "finishDataId": "完成数据id",
+  "totalAssets": "资产总额",
+  "baseLine": "基准值",
+  "challengeValue": "挑战值",
+  "targetValue": "目标值",
+  "finishValue": "完成值",
+  "finishRate": "完成率",
+  "targetLevel": "目标分档",
+  "url": "附件",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "删除标识 0 正常  1删除",
+  "tenantId": "租户id"
+}

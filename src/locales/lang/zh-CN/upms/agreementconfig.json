@@ -1,0 +1,10 @@
+{
+  "id": "PK",
+  "tenantId": "所属租户",
+  "delFlag": "逻辑删除标记（0：显示；1：隐藏）",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间",
+  "agreementType": "协议类型",
+  "agreementName": "协议名",
+  "agreementContent": "协议内容"
+}

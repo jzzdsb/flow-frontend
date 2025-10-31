@@ -1,0 +1,16 @@
+{
+  "id": "id",
+  "indexId": "指标id",
+  "finishDataId": "完成数据id",
+  "weight": "权重",
+  "finishValue": "完成值",
+  "level": "档位",
+  "finishRate": "完成率",
+  "url": "附件",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "删除标识 0 正常  1删除",
+  "tenantId": "租户id"
+}

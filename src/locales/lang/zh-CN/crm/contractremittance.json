@@ -1,0 +1,14 @@
+{
+  "id": "主键ID",
+  "contractId": "合同",
+  "paymentStage": "回款阶段",
+  "remittanceAmount": "回款金额(元)",
+  "remittanceDate": "回款日期",
+  "actualArrivalDate": "实际到账日期",
+  "remark": "备注",
+  "creatorId": "创建人ID",
+  "createTime": "创建时间",
+  "updaterId": "更新人ID",
+  "updateTime": "更新时间",
+  "delFlag": "是否删除"
+}

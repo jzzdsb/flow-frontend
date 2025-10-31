@@ -1,0 +1,14 @@
+{
+  "config": "第三方登录账号配置",
+  "wxAppId": "wxAppId",
+  "wxAppSecret": "wxAppSecret",
+  "qqAppId": "qq的AppId",
+  "qqAppIdRequired": "qq的AppId不能为空",
+  "qqAppKey": "qq的appKey",
+  "qqAppKeyRequired": "qq的appKey不能为空",
+  "wechat": "微信",
+  "wechatAppId": "微信的AppId",
+  "wechatAppIdRequired": "微信的AppId不能为空",
+  "wechatAppSecret": "微信的AppSecret",
+  "wechatAppSecretRequired": "微信的AppSecret不能为空"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ID",
+  "name": "Name",
+  "type": "Category",
+  "parentId": "Parent Name",
+  "sort": "Sort",
+  "remark": "Remark",
+  "tenantId": "Tenant Id",
+  "delFlag": "Del Flag",
+  "createTime": "Create Time",
+  "updateTime": "Update Time"
+  }

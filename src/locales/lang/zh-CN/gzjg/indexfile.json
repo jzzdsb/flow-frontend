@@ -1,0 +1,10 @@
+{
+  "id": "主键ID",
+  "dataId": "关联数据ID",
+  "fileType": "文件类型",
+  "fileKey": "存储路径",
+  "fileHash": "文件哈希",
+  "tenantId": "租户ID",
+  "createId": "上传人ID",
+  "createTime": "上传时间"
+}

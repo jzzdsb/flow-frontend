@@ -1,0 +1,19 @@
+{
+  "id": "主键ID",
+  "indexCode": "指标编码",
+  "indexName": "指标名称",
+  "dataType": "数据类型",
+  "fieldDef": "字段定义",
+  "formConfig": "表单配置",
+  "categoryTreeIds": "分类路径",
+  "orgRel": "机构关系",
+  "dataFrom": "数据来源",
+  "dataFromDetail": "数据来源详情",
+  "version": "版本号",
+  "status": "状态",
+  "tenantId": "租户ID",
+  "createId": "创建人ID",
+  "createTime": "创建时间",
+  "updateId": "最后修改人ID",
+  "updateTime": "修改时间"
+}

@@ -1,0 +1,12 @@
+{
+  "clickLoadMore": "点击加载更多",
+  "noMore": "没有更多了",
+  "follow": "关注",
+  "unfollow": "取消关注",
+  "clickMenu": "点击菜单",
+  "clickMenuLink": "点击菜单链接",
+  "scanResult": "扫码结果：",
+  "send": "发送(S)",
+  "disconnection": "断线了:",
+  "articleLimitMessage": "图文消息条数限制在1条以内，已默认发送第一条"
+}

@@ -1,0 +1,16 @@
+{
+"id": "Id",
+"todoCode": "Todo Code",
+"systemCode": "System Code",
+"systemName": "System Name",
+"title": "Title",
+"content": "Content",
+"priority": "Priority",
+"status": "Status",
+"todoAssignee": "Todo Assignee",
+"expireTime": "Expire Time",
+"createId": "Create Id",
+"updateId": "Update Id",
+"createTime": "Create Time",
+"updateTime": "Update Time"
+}

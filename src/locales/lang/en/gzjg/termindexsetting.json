@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"termTimeId": "Term Time Id",
+"year": "Year",
+"type": "Type",
+"companyType": "Company Type",
+"firstLevel": "First Level",
+"isSecond": "Is Second",
+"secondLevel": "Second Level",
+"sort": "Sort",
+"weightValue": "Weight Value",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

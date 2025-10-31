@@ -1,0 +1,12 @@
+{
+"id": "Id",
+"enterpriseTypeId": "Enterprise Type Id",
+"enterpriseId": "Enterprise Id",
+"year": "Year",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag"
+}

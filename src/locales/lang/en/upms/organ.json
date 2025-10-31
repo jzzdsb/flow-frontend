@@ -1,0 +1,17 @@
+{
+  "address": "Address",
+  "code": "Code",
+  "createTime": "Create Time",
+  "email": "Email",
+  "fax": "Fax",
+  "id": "ID",
+  "name": "Name",
+  "orgCodeExists": "Organization code already exists",
+  "parentId": "Parent Id",
+  "phone": "Phone",
+  "remarks": "Remarks",
+  "sort": "Sort",
+  "tenantId": "Tenant Id",
+  "type": "Type",
+  "updateTime": "Update Time"
+}

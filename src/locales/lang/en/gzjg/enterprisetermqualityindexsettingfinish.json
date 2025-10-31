@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"indexId": "Index Id",
+"finishDataId": "Finish Data Id",
+"type": "Type",
+"baseValue": "Base Value",
+"oneYear": "One Year",
+"twoYear": "Two Year",
+"threeYear": "Three Year",
+"finishValue": "Finish Value",
+"finishRate": "Finish Rate",
+"url": "Url",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag"
+}

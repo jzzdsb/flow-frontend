@@ -1,0 +1,21 @@
+{
+"id": "Id",
+"firstGroup": "First Group",
+"belongEnterprise": "Belong Enterprise",
+"enterpriseLeader": "Enterprise Leader",
+"position": "Position",
+"entertainTime": "Entertain Time",
+"entertainPeopleNumber": "Entertain People Number",
+"costMoney": "Cost Money",
+"entertainPeople": "Entertain People",
+"entertainAddress": "Entertain Address",
+"togetherPeople": "Together People",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag",
+"enterpriseId": "Enterprise Id"
+}

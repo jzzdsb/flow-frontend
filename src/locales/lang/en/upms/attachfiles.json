@@ -1,0 +1,15 @@
+{
+  "id": "Id",
+  "delFlag": "Del Flag",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "associationId": "Association Id",
+  "name": "Name",
+  "path": "Path",
+  "type": "Type",
+  "sizes": "Size",
+  "systemName": "System Name",
+  "remark": "Remark",
+  "createId": "Create Id",
+  "updateId": "Update Id"
+}

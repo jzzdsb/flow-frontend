@@ -1,0 +1,10 @@
+{
+  "enter4DigitCode": "Please enter the 4-digit verification code",
+  "enterCorrectPhoneNumber": "please enter a valid phone number",
+  "enterPhoneNumber": "Please enter the phone number",
+  "enterVerificationCode": "please enter verification code",
+  "login": "Log in",
+  "resendAfterTime": "Can be resent after %{time} seconds",
+  "sendVerificationCode": "Send the verification code",
+  "verificationCodeSent": "Verification code sent successfully"
+}

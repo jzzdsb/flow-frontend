@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"firstGroup": "First Group",
+"position": "Position",
+"person": "Person",
+"reason": "Reason",
+"cost": "Cost",
+"startTime": "Start Time",
+"endTime": "End Time",
+"days": "Days",
+"address": "Address",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag",
+"enterpriseId": "Enterprise Id"
+}

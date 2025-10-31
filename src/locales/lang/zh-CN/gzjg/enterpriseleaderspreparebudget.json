@@ -1,0 +1,18 @@
+{
+  "id": "id",
+  "year": "年份",
+  "belongFirstGroup": "所属一级集团",
+  "position": "正职/副职",
+  "trainingCostBudget": "培训费用预算",
+  "businessEntertainmentExpenses": "业务招待费用",
+  "communicationExpenses": "通信费用预算",
+  "travelExpenses": "差旅费用预算",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户id",
+  "delFlag": "是否删除 0正常 1删除",
+  "enterpriseId": "企业Id"
+}

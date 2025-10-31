@@ -1,0 +1,16 @@
+{
+  "id": "id",
+  "firstGroup": "集团",
+  "personnel": "报销人员",
+  "position": "职位",
+  "year": "年份",
+  "month": "月份",
+  "money": "报销金额(元)",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户",
+  "delFlag": "删除标识  0 正常 1 删除"
+}

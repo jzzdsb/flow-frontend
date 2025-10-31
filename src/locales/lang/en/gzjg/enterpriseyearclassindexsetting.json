@@ -1,0 +1,14 @@
+{
+"id": "Id",
+"enterpriseYearIndexSubmitId": "Enterprise Year Index Submit Id",
+"name": "Name",
+"baseValue": "Base Value",
+"targetValue": "Target Value",
+"url": "Url",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

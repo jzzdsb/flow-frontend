@@ -1,0 +1,9 @@
+{
+  "enterArticleContent": "请输入内容",
+  "focusEvent": "获得焦点事件",
+  "imageInsertionFailed": "图片插入失败",
+  "imageLoadError": "图片加载出错",
+  "lostFocusEvent": "失去焦点事件",
+  "noteOnlySupportsPublicLinks": "注意！小程序只支持公众号图文链接",
+  "pleaseWaitImageUpload": "请稍等，图片上传中"
+}

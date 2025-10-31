@@ -1,0 +1,9 @@
+{
+  "id": "主键ID",
+  "indexId": "指标ID",
+  "organId": "组织机构ID",
+  "term": "时间维度",
+  "value": "指标值",
+  "version": "数据版本",
+  "tenantId": "租户ID"
+}

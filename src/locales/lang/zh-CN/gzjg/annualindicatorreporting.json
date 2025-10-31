@@ -1,0 +1,21 @@
+{
+  "id": "id",
+  "enterpriseType": "企业类别",
+  "enterpriseId": "企业id",
+  "enterpriseName": "企业名称",
+  "year": "年度",
+  "contacts": "联系人",
+  "contactsPhone": "联系电话",
+  "submitTime": "上报时间",
+  "status": "上报状态",
+  "issuedTime": "下发时间",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户id",
+  "delFlag": "删除标识",
+  "qualityIndexSettingList":"质量效益指标",
+  "classIndexSettingList": "分类指标设置",
+  "benchmarkIndexSettingList": "对标指标设置"
+}

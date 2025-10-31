@@ -1,0 +1,10 @@
+{
+  "alipay": "Alipay",
+  "pay": "pay",
+  "payTip": "After successful payment, closing the pop-up window will automatically refresh the page.",
+  "pleasePay": "Please pay",
+  "selectPayment": "choose the payment method",
+  "selectPaymentTip": "Please choose another payment method",
+  "wechat": "WeChat",
+  "yuan": "Yuan"
+}

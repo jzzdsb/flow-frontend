@@ -1,0 +1,12 @@
+{
+  "confirm": "确定",
+  "tip": "提示: 图片右键保存图片, 请在微信中打开.",
+  "qrCodeColor": "小程序码颜色",
+  "default": "默认",
+  "custom": "自定义",
+  "selectColor": "选择颜色",
+  "qrCodeWidth": "二维码宽度（px）",
+  "enterQRCodeWidth": "请输入二维码宽度",
+  "transparentBackground": "是否透明底色",
+  "chooseColor": "请选择颜色"
+}

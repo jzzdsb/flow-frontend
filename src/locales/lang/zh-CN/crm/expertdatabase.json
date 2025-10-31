@@ -1,0 +1,15 @@
+{
+  "id": "专家ID",
+  "expertName": "专家姓名",
+  "workUnit": "工作单位",
+  "position": "职务",
+  "phone": "手机号码",
+  "researchDirection": "研究方向",
+  "status": "状态",
+  "remark": "备注",
+  "creatorId": "创建人ID",
+  "createTime": "创建时间",
+  "updaterId": "更新人ID",
+  "updateTime": "更新时间",
+  "delFlag": "是否删除"
+}

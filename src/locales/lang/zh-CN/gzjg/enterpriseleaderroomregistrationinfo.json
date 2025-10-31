@@ -1,0 +1,16 @@
+{
+  "id": "id",
+  "firstGroup": "一级集团",
+  "leaderName": "负责人姓名",
+  "leaderPosition": "负责人职务",
+  "roomLocation": "房间位置",
+  "roomArea": "房屋面积(m²)",
+  "roomAddress": "房屋地址",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户",
+  "delFlag": "删除标识  0 正常 1 删除"
+}

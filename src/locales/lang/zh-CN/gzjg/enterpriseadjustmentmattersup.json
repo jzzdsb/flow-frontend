@@ -1,0 +1,16 @@
+{
+  "id": "id",
+  "dataId": "归属数据Id",
+  "itemName": "调整事项",
+  "profitTotalEffect": "对利润总额影响",
+  "economyAddEffect": "对经济增加值影响",
+  "assessmentDepartment": "考核处室",
+  "reason": "调整理由",
+  "url": "相关附件",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户id"
+}

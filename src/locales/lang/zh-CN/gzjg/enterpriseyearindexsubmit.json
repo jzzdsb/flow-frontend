@@ -1,0 +1,17 @@
+{
+  "id": "id",
+  "enterpriseTypeId": "企业类别",
+  "enterpriseId": "企业id",
+  "year": "年度",
+  "contacts": "联系人",
+  "contactsPhone": "联系电话",
+  "submitTime": "填报时间",
+  "status": "下发状态",
+  "issuedTime": "下发时间",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户id",
+  "delFlag": "删除标识"
+}

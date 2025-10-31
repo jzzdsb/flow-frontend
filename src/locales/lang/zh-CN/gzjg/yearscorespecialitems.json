@@ -1,0 +1,13 @@
+{
+  "id": "主健id",
+  "year": "年度",
+  "enterpriseCategoryId": "企业类别地",
+  "enterpriseId": "企业id",
+  "deductionScore": "加分值",
+  "createId": "创建人",
+  "createTime": "创建时间",
+  "updateId": "更者",
+  "updateTime": "更新时间",
+  "delFlag": "删除标识 0 正常  1删除",
+  "tenantId": "租户id"
+}

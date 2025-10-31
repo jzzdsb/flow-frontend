@@ -1,0 +1,22 @@
+{
+"id": "Id",
+"systemCode": "System Code",
+"systemName": "System Name",
+"systemType": "System Type",
+"apiUrl": "Api Url",
+"apiVersion": "Api Version",
+"token": "Token",
+"secretKey": "Secret Key",
+"notifyType": "Notify Type",
+"retryTimes": "Retry Times",
+"timeout": "Timeout",
+"status": "Status",
+"description": "Description",
+"contactName": "Contact Name",
+"contactPhone": "Contact Phone",
+"contactEmail": "Contact Email",
+"createId": "Create Id",
+"updateId": "Update Id",
+"createTime": "Create Time",
+"updateTime": "Update Time"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "主键",
+  "systemCode": "系统编码",
+  "systemName": "系统名称",
+  "systemType": "系统类型",
+  "apiUrl": "API接口地址",
+  "apiVersion": "API版本",
+  "token": "认证Token",
+  "secretKey": "加密密钥",
+  "notifyType": "通知方式",
+  "retryTimes": "重试次数",
+  "timeout": "超时时间",
+  "status": "状态",
+  "description": "系统描述",
+  "contactName": "联系人",
+  "contactPhone": "联系电话",
+  "contactEmail": "联系邮箱",
+  "createId": "创建人",
+  "updateId": "最后修改人",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间"
+}

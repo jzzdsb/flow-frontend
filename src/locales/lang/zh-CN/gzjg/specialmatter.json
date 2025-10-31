@@ -1,0 +1,15 @@
+{
+  "id": "id",
+  "year": "年度",
+  "name": "事项名称",
+  "content": "事项内容",
+  "assessmentDepartment": "考核处室",
+  "assessCriteria": "考核标准",
+  "sort": "排序",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "更新者",
+  "updateTime": "更新时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户编号"
+}

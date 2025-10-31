@@ -1,0 +1,14 @@
+{
+"id": "Id",
+"contractId": "Contract Id",
+"remittanceAmount": "Remittance Amount",
+"paymentStage": "Payment Stage",
+"remittanceDate": "Remittance Date",
+"actualArrivalDate": "Actual Arrival Date",
+"remark": "Remark",
+"creatorId": "Creator Id",
+"createTime": "Create Time",
+"updaterId": "Updater Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "id",
+  "indexId": "考核指标id",
+  "finishDataId": "完成数据id",
+  "targetValue": "目标值",
+  "finishValue": "完成值",
+  "finishRate": "完成率",
+  "url": "附件",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "删除标识",
+  "tenantId": "租户id"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "id",
+  "indexId": "指标数据id",
+  "finishDataId": "完成数据id",
+  "type": "类型 1、质量指标 2、分类指标",
+  "baseValue": "基准值",
+  "oneYear": "第一年",
+  "twoYear": "第二年",
+  "threeYear": "第三年",
+  "finishValue": "完成值",
+  "finishRate": "完成率",
+  "url": "附件",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户id",
+  "delFlag": "删除标识"
+}

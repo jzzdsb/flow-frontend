@@ -1,0 +1,12 @@
+{
+  "chooseColor": "Pick a color, please",
+  "confirm": "Sure",
+  "custom": "customize",
+  "default": "default",
+  "enterQRCodeWidth": "Please enter the QR code width",
+  "qrCodeColor": "Mini program code color",
+  "qrCodeWidth": "QR code width (px)",
+  "selectColor": "choose the color",
+  "tip": "Tip: Right click on the picture to save the picture, please open it in WeChat.",
+  "transparentBackground": "Whether the background color is transparent"
+}

@@ -1,0 +1,20 @@
+{
+"id": "Id",
+"companyId": "Company Id",
+"serialNumber": "Serial Number",
+"qualificationName": "Qualification Name",
+"qualificationType": "Qualification Type",
+"issuingAuthority": "Issuing Authority",
+"issueDate": "Issue Date",
+"validUntil": "Valid Until",
+"certificateNumber": "Certificate Number",
+"qualificationLevel": "Qualification Level",
+"businessScope": "Business Scope",
+"remarks": "Remarks",
+"status": "Status",
+"delFlag": "del Flag",
+"createTime": "Create Time",
+"updateTime": "Update Time",
+"creatorId": "Creator Id",
+"updaterId": "Updater Id"
+}

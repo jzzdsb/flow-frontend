@@ -1,0 +1,9 @@
+{
+  "enterArticleContent": "Please enter the article content",
+  "focusEvent": "Get focus event",
+  "imageInsertionFailed": "Image insertion failed",
+  "imageLoadError": "Image loading error",
+  "lostFocusEvent": "lost focus event",
+  "noteOnlySupportsPublicLinks": "Notice! \nOnly supports public account image and text links",
+  "pleaseWaitImageUpload": "Please wait a moment, the picture is being uploaded"
+}

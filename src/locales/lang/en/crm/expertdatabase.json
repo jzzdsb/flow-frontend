@@ -1,0 +1,15 @@
+{
+"id": "Id",
+"expertName": "Expert Name",
+"workUnit": "Work Unit",
+"position": "Position",
+"phone": "Phone",
+"researchDirection": "Research Direction",
+"status": "Status",
+"remark": "Remark",
+"creatorId": "Creator Id",
+"createTime": "Create Time",
+"updaterId": "Updater Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag"
+}

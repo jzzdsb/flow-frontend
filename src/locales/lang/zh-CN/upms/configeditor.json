@@ -1,0 +1,8 @@
+{
+  "createTime": "创建时间",
+  "config": "文本编辑器配置",
+  "editorType": "编辑器类型",
+  "id": "ID",
+  "tenantId": "所属租户",
+  "updateTime": "最后更新时间"
+}

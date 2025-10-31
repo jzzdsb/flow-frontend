@@ -1,0 +1,15 @@
+{
+  "accessTokenValidity": "Access Token Validity",
+  "additionalInformation": "Additional Information",
+  "authorities": "Authorities",
+  "authorizedGrantTypes": "Authorized Grant Types",
+  "autoapprove": "Autoapprove",
+  "clientSecret": "Client Secret",
+  "id": "ID",
+  "refreshTokenValidity": "Refresh Token Validity",
+  "resourceIds": "Resource Ids",
+  "scope": "Scope",
+  "webServerRedirectUri": "Web Server Redirect Uri",
+  "tips": "Tip: Use the Spring Security OAuth2.0 mechanism to inquire on the Internet.",
+  "document": "Related document"
+}

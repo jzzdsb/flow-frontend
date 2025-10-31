@@ -1,0 +1,16 @@
+{
+"id": "Id",
+"year": "Year",
+"industryWide": "Industry Wide",
+"industryName": "Industry Name",
+"industryCode": "Industry Code",
+"indexLevel": "Index Level",
+"indexName": "Index Name",
+"indexScore": "Index Score",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

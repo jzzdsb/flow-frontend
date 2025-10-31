@@ -1,0 +1,15 @@
+{
+"id": "Id",
+"rev": "Rev",
+"name": "Name",
+"key": "Key",
+"category": "Category",
+"createTime": "Create Time",
+"lastUpdateTime": "Last Update Time",
+"version": "Version",
+"metaInfo": "Meta Info",
+"deploymentId": "Deployment Id",
+"editorSourceValueId": "Editor Source Value Id",
+"editorSourceExtraValueId": "Editor Source Extra Value Id",
+"tenantId": "Tenant Id"
+}

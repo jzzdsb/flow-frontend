@@ -1,0 +1,15 @@
+{
+"id": "Id",
+"qualificationName": "Qualification Name",
+"qualificationType": "Qualification Type",
+"issuingAuthority": "Issuing Authority",
+"issueDate": "Issue Date",
+"validUntil": "Valid Until",
+"remarks": "Remarks",
+"status": "Status",
+"delFlag": "Del Flag",
+"createTime": "Create Time",
+"updateTime": "Update Time",
+"creatorId": "Creator Id",
+"updaterId": "Updater Id"
+}

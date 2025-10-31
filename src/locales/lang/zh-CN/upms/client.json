@@ -1,0 +1,16 @@
+{
+  "accessTokenValidity": "令牌时效(s)",
+  "additionalInformation": "扩展信息",
+  "authorities": "权限",
+  "authorizedGrantTypes": "授权模式",
+  "autoapprove": "自动放行",
+  "clientSecret": "终端密钥",
+  "id": "终端id",
+  "refreshTokenValidity": "刷新时效(s)",
+  "resourceIds": "",
+  "scope": "作用域",
+  "webServerRedirectUri": "回调地址",
+  "resourceIds": "资源ID",
+  "tips": "提示: 使用Spring Security OAuth2.0机制,具体自行网上查询.",
+  "document": "相关文档"
+}

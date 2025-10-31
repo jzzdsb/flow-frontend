@@ -1,0 +1,13 @@
+{
+  "author": "作者",
+  "createId": "创建者ID",
+  "createTime": "创建时间",
+  "genKey": "服务的路由key",
+  "id": "ID",
+  "moduleName": "生成模块名",
+  "packageName": "生成包路径",
+  "tableComment": "表描述",
+  "tableName": "表名",
+  "tablePrefix": "表前缀",
+  "updateTime": "最后更新时间"
+}

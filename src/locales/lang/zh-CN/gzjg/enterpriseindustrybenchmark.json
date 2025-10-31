@@ -1,0 +1,19 @@
+{
+  "id": "id",
+  "year": "年度",
+  "industryWide": "企业规模",
+  "industryName": "行业名称",
+  "industryCode": "行业代码",
+  "indexName": "指标名称",
+  "excellentScore": "优秀值",
+  "goodScore": "良好值",
+  "averageScore": "平均值",
+  "lowerScore": "较低值",
+  "poorScore": "较差值",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "更新者",
+  "updateTime": "更新时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户编号"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "Id",
+  "rev": "Rev",
+  "category": "Category",
+  "name": "Name",
+  "key": "Key",
+  "version": "Version",
+  "deploymentId": "Deployment Id",
+  "resourceName": "Resource Name",
+  "dgrmResourceName": "Dgrm Resource Name",
+  "description": "Description",
+  "hasStartFormKey": "Has Start Form Key",
+  "hasGraphicalNotation": "Has Graphical Notation",
+  "suspensionState": "Suspension State",
+  "tenantId": "Tenant Id",
+  "engineVersion": "Engine Version",
+  "derivedFrom": "Derived From",
+  "derivedFromRoot": "Derived From Root",
+  "derivedVersion": "Derived Version"
+  }

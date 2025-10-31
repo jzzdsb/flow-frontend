@@ -1,0 +1,11 @@
+{
+  "id": "Id",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "pageType": "Page Type",
+  "pageName": "Page Name",
+  "pageComponent": "Page Component",
+  "clientType": "Client Type",
+  "pageImg": "Page Img",
+  "pageDesc": "Page Desc"
+}

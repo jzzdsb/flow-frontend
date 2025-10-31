@@ -1,0 +1,10 @@
+{
+"id": "Id",
+"dataId": "Data Id",
+"fileType": "File Type",
+"fileKey": "File Key",
+"fileHash": "File Hash",
+"tenantId": "Tenant Id",
+"createId": "Create Id",
+"createTime": "Create Time"
+}

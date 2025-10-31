@@ -1,0 +1,19 @@
+{
+  "id": "id",
+  "firstGroup": "一级集团",
+  "position": "职务",
+  "person": "出差人员",
+  "reason": "出差事由",
+  "cost": "产生费用(元)",
+  "startTime": "出差时间",
+  "endTime": "返回时间",
+  "days": "出差天数",
+  "address": "出差地点",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "tenantId": "租户",
+  "delFlag": "删除标识  0 正常 1 删除",
+  "enterpriseId": "企业id"
+}

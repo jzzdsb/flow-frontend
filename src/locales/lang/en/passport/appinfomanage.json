@@ -1,0 +1,17 @@
+{
+    "id": "Id",
+    "delFlag": "Del Flag",
+    "enable": "Enable",
+    "appType": "App Type",
+    "code": "Code",
+    "name": "Name",
+    "icon": "Icon",
+    "sort": "Sort",
+    "url": "Url",
+    "createId": "Create Id",
+    "updateId": "Update Id",
+    "createTime": "Create Time",
+    "updateTime": "Update Time",
+    "monitorStatus": "monitor Status",
+    "displayScene": "Display Scene"
+}

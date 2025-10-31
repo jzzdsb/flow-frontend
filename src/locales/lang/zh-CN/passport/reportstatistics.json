@@ -1,0 +1,14 @@
+{
+  "id": "id",
+  "systemName": "系统名称",
+  "tableName": "表名",
+  "enterpriseName": "填报企业",
+  "reportSize": "填报字段数量",
+  "fieldsRatio": "填报比例",
+  "reportFields": "填报字段",
+  "reportTime": "填报时间",
+  "reportCount": "填报条数",
+  "operationType": "操作类型",
+  "allFields": "所有字段",
+  "allSize": "总的字段数量"
+}

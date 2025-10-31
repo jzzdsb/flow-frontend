@@ -1,0 +1,10 @@
+{
+  "createTime": "Create Time",
+  "id": "ID",
+  "name": "Name",
+  "password": "Password",
+  "tenantId": "Tenant Id",
+  "updateTime": "Update Time",
+  "url": "Url",
+  "username": "Username"
+}

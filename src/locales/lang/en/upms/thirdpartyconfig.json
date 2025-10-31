@@ -1,0 +1,14 @@
+{
+  "config": "Third-party login account configuration",
+  "qqAppId": "Qq AppId",
+  "qqAppIdRequired": "The AppId of qq cannot be empty",
+  "qqAppKey": "Qq qqAppKey",
+  "qqAppKeyRequired": "qq’s appKey cannot be empty",
+  "wechat": "WeChat",
+  "wechatAppId": "WeChat AppId",
+  "wechatAppIdRequired": "WeChat AppId cannot be empty",
+  "wechatAppSecret": "WeChat AppSecret",
+  "wechatAppSecretRequired": "WeChat’s AppSecret cannot be empty",
+  "wxAppId": "wxAppId",
+  "wxAppSecret": "wxAppSecret"
+}

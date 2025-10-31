@@ -1,0 +1,17 @@
+{
+"id": "Id",
+"firstGroup": "First Group",
+"name": "Name",
+"position": "Position",
+"person": "Person",
+"cost": "Cost",
+"startTime": "Start Time",
+"endTime": "End Time",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag"
+}

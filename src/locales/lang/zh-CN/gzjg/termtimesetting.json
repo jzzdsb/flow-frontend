@@ -1,0 +1,13 @@
+{
+  "id": "id",
+  "termOfOfficeCycle": "任期周期",
+  "starttime": "任期开始时间",
+  "endtime": "任期结束时间",
+  "sort": "排序",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "0 正常  1删除",
+  "tenantId": "租户id"
+}

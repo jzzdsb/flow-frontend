@@ -1,0 +1,18 @@
+{
+"id": "Id",
+"year": "Year",
+"enterpriseCategoryId": "Enterprise Category Id",
+"enterpriseId": "Enterprise Id",
+"bonusItem": "Bonus Item",
+"bonusCategory": "Bonus Category",
+"bonusValue": "Bonus Value",
+"attachment": "Attachment",
+"uploadTime": "Upload Time",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

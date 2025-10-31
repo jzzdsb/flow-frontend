@@ -1,0 +1,7 @@
+{
+"parentId": "Parent Id",
+"childId": "Child Id",
+"relType": "Rel Type",
+"relDesc": "Rel Desc",
+"tenantId": "Tenant Id"
+}

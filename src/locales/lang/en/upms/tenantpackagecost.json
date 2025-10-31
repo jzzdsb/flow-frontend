@@ -1,0 +1,12 @@
+{
+  "amount": "Amount",
+  "createTime": "Create Time",
+  "id": "ID",
+  "img": "Img",
+  "oneDay": "1 day",
+  "oneMonth": "1 month",
+  "oneYear": "1 year",
+  "packageId": "Package Id",
+  "type": "Type",
+  "updateTime": "Update Time"
+}

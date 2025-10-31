@@ -1,0 +1,16 @@
+{
+  "id": "主键",
+  "delFlag": "删除状态",
+  "enable": "启用状态",
+  "appType": "类型",
+  "code": "应用编码",
+  "name": "名称",
+  "icon": "图标",
+  "sort": "排序",
+  "url": "跳转链接",
+  "createId": "创建人",
+  "updateId": "最后修改人",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间",
+  "monitorStatus": "应用状态"
+}

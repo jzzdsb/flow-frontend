@@ -1,0 +1,12 @@
+{
+  "articleLimitMessage": "The number of graphic messages is limited to 1, and the first one is sent by default.",
+  "clickLoadMore": "Click to load more",
+  "clickMenu": "click menu",
+  "clickMenuLink": "Click on the menu link",
+  "disconnection": "Disconnected:",
+  "follow": "focus on",
+  "noMore": "no more",
+  "scanResult": "Scan code results:",
+  "send": "Send(S)",
+  "unfollow": "unsubscribe"
+}

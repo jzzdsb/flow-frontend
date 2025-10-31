@@ -1,0 +1,19 @@
+{
+"id": "Id",
+"indexId": "Index Id",
+"finishDataId": "Finish Data Id",
+"totalAssets": "Total Assets",
+"baseLine": "Base Line",
+"challengeValue": "Challenge Value",
+"targetValue": "Target Value",
+"finishValue": "Finish Value",
+"finishRate": "Finish Rate",
+"targetLevel": "Target Level",
+"url": "Url",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

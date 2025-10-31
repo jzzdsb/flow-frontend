@@ -1,0 +1,5 @@
+{
+  "roleId": "角色ID",
+  "tenantId": "所属租户",
+  "userId": "用户ID"
+}

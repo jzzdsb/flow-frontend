@@ -1,0 +1,19 @@
+{
+  "id": "回访计划ID",
+  "planCode": "计划编号",
+  "planName": "计划名称",
+  "companyId": "公司",
+  "customerId": "客户",
+  "visitType": "回访类型",
+  "visitPurpose": "回访目的",
+  "plannedDate": "计划回访时间",
+  "ownerUserId": "负责人",
+  "priorityLevel": "优先级",
+  "status": "状态",
+  "description": "计划描述",
+  "creatorId": "创建者ID",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "delFlag": "删除标志",
+  "remark": "备注"
+}

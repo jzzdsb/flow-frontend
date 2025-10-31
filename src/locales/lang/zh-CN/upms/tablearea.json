@@ -1,0 +1,14 @@
+{
+  "code": "长途区号",
+  "first": "首字母",
+  "id": "ID",
+  "lat": "纬度",
+  "level": "层级 0 1 2 省市区县",
+  "lng": "经度",
+  "mergename": "全称",
+  "name": "名称",
+  "pid": "父id",
+  "pinyin": "拼音",
+  "shortname": "简称",
+  "zip": "邮编"
+}

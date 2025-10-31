@@ -1,0 +1,17 @@
+{
+  "address": "地址",
+  "code": "机构编码",
+  "createTime": "创建时间",
+  "email": "邮箱",
+  "fax": "传真",
+  "id": "机构",
+  "name": "机构名称",
+  "parentId": "父机构",
+  "phone": "电话",
+  "remarks": "备注",
+  "sort": "排序",
+  "tenantId": "租户ID",
+  "type": "机构类型",
+  "updateTime": "修改时间",
+  "orgCodeExists": "机构编码已经存在"
+}

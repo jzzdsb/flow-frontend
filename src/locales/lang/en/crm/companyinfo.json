@@ -1,0 +1,13 @@
+{
+"id": "Id",
+"companyName": "Company Name",
+"industry": "Industry",
+"address": "Address",
+"remark": "Remark",
+"creatorId": "Creator Id",
+"createTime": "Create Time",
+"updaterId": "Updater Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

@@ -1,0 +1,12 @@
+{
+  "amount": "金额",
+  "createTime": "创建时间",
+  "id": "主键",
+  "img": "图片",
+  "packageId": "租户套餐ID",
+  "type": "计费类型",
+  "updateTime": "更新",
+  "oneDay": "1天",
+  "oneMonth": "1个月",
+  "oneYear": "1年"
+}

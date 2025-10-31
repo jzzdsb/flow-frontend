@@ -1,0 +1,13 @@
+{
+"id": "Id",
+"delFlag": "Del Flag",
+"sort": "Sort",
+"name": "Name",
+"type": "Type",
+"source1": "Source1",
+"source2": "Source2",
+"createId": "Create Id",
+"updateId": "Update Id",
+"createTime": "Create Time",
+"updateTime": "Update Time"
+}

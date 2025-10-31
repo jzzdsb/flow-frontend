@@ -1,0 +1,22 @@
+{
+"id": "Id",
+"interfaceName": "Interface Name",
+"implName": "Impl Name",
+"displayName": "Display Name",
+"actualClass": "Actual Class",
+"implConfig": "Impl Config",
+"priority": "Priority",
+"scope": "Scope",
+"version": "Version",
+"groupName": "Group Name",
+"conditions": "Conditions",
+"enabled": "Enabled",
+"remark": "Remark",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id",
+"extValue": "Ext Value"
+}

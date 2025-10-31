@@ -1,0 +1,17 @@
+{
+  "confirmDeletion": "Confirm deletion?",
+  "createTime": "Create Time",
+  "dataValue": "data value",
+  "description": "Description",
+  "enterDataValue": "Please enter data value",
+  "enterSorting": "Please enter sorting",
+  "enterTagName": "Please enter a tag name",
+  "id": "ID",
+  "keyValueList": "key value list",
+  "remarks": "Remarks",
+  "tagName": "tag name",
+  "type": "Type",
+  "typeKeyValueList": "Key value list, type:",
+  "updateTime": "Update Time",
+  "warning": "warn"
+}

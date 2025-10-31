@@ -1,0 +1,18 @@
+{
+  "id": "ID",
+  "creatorId": "创建人ID",
+  "createTime": "创建时间",
+  "updaterId": "更新人ID",
+  "updateTime": "更新时间",
+  "delFlag": "删除标志",
+  "remark": "备注",
+  "pmProjectId": "项目ID",
+  "advanceStatus": "是否存在提前实施",
+  "projectBudget": "项目预算",
+  "approvalStatus": "审核状态",
+  "submitTime": "审核提交时间",
+  "approvalTime": "审核通过时间",
+  "organId": "机构ID",
+  "submitBy": "提交人ID",
+  "submitName": "提交人名称"
+}

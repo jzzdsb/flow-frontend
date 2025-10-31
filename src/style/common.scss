@@ -1,0 +1,220 @@
+// 按钮功能样式
+.btn {
+  padding: 4px 16px;
+  font-weight: none;
+  border-radius: 4px;
+  margin-right: 12px;
+}
+
+// 主按钮
+.primary-btn {
+  @extend .btn;
+  color: #FFF;
+  background: #1677fe;
+  border: 1px solid #1677fe;
+
+  &:hover {
+    background: #1677fe;
+    border-color: #1677fe;
+    color: #FFF;
+  }
+}
+
+// 次按钮
+.sub-btn {
+  @extend .btn;
+  color: #505363;
+  border: 1px solid #b5bcc9;
+  background: none;
+
+  &:hover {
+    border-color: #b5bcc9;
+    color: #505363;
+    background: none;
+  }
+}
+
+// 主按钮禁用
+.primary-btn.el-button.is-disabled {
+  color: #e9ecfe;
+  background: #c1cafd;
+}
+
+// 次按钮禁用
+.sub-btn.el-button.is-disabled {
+  color: #dfe4fd;
+  border-color: #e9ecfd;
+}
+
+
+// tag标签
+.tag-warning {
+  color: #f7b618 !important;
+  border-color: #f7b618 !important;
+  background-color: #fcf6ec !important;
+}
+
+.tag-danger {
+  color: #ea4328 !important;
+  border-color: #ea4328 !important;
+  background-color: #fcf6ec !important;
+}
+
+.tag-success {
+  color: #27ad58 !important;
+  border-color: #27ad58 !important;
+  background-color: #bdefca !important;
+}
+
+// 通用小标题
+.sub-title {
+  display: flex;
+  position: relative;
+  height: 34px;
+  padding-left: 12px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  text-align: left;
+  line-height: 34px;
+  color: #21252e;
+  font-weight: 500;
+
+  &::before {
+    position: absolute;
+    content: "";
+    background-color: #165dff;
+    width: 4px;
+    height: 20px;
+    left: 0;
+    top:8px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    border-radius: 2px;
+  }
+
+  .right {
+    position: absolute;
+    right: 0px;
+    bottom: 2px;
+  }
+}
+
+// 卡片标题
+.table-title {
+  display: flex;
+  position: relative;
+  margin-bottom: 12px;
+
+  .left {
+    display: flex;
+    align-items: center;
+    color: #21252e;
+    font-size: 16px;
+    font-weight: 500;
+    height: 30px;
+    line-height: 30px;
+
+    img{
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      margin-right: 12px;
+    }
+  }
+
+  .right {
+    position: absolute;
+    right: 0px;
+    height: 40px;
+  }
+}
+
+// 表格单元格
+.text-col {
+  // display: inline-block;
+  width: 100%;
+  color:#165dff;
+  cursor: pointer;
+  overflow:hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+// 分页--Table组件不方便带分页时适用
+.pagination-wrap {
+  width: 100%;
+  float: right;
+  display: flex;
+  justify-content:flex-end;
+  margin: 16px 0 20px 0;
+}
+
+// 详情个人数据
+.info-wrap {
+  width: 240px;
+  overflow:hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+// 详情文本域
+.textarea-wrap {
+  width: 633px;
+  overflow-wrap: break-word;
+}
+
+// 表单开发
+.low-select-radio {
+  padding: 0 5px;
+  .el-radio__label {
+    display: none;
+  }
+}
+
+// tootip样式
+.tooltip-width {
+  max-width: 30vw;
+}
+
+.cursor-pointer{
+  cursor: pointer;
+}
+
+.w-240 {
+  width: 240px
+}
+
+.w-100px {
+  width: 100px
+}
+
+.ml-20 {
+  margin-left: 20px;
+}
+
+.mr-20 {
+  margin-right: 20px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mt-20 {
+  margin-top: 16px;
+}
+
+// 所有的分页工具，放置最右边
+.avue-crud__pagination .el-card__body .el-pagination {
+  justify-content: flex-end !important;
+}
+
+.hide-table-header {
+  .avue-crud__header {
+    display: none;
+  }
+}
+
+.el-form-item__label {
+  font-weight: bold;
+}

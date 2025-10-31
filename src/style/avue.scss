@@ -1,0 +1,175 @@
+/* 覆盖avue-table */
+.avue-crud {
+  width: 100%;
+  height: 100%;
+  margin-bottom: 45px;
+  font-size: 14px;
+  line-height: 1.5em;
+  border-collapse: collapse;
+
+  th {
+    max-width: 250px;
+    padding: 15px;
+    font-weight: 400;
+    color: #909399;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid #dcdfe6;
+  }
+
+  td {
+    max-width: 250px;
+    padding: 15px;
+    color: #606266;
+    border-bottom: 1px solid #dcdfe6;
+  }
+
+  .el-table--default .cell {
+    position: relative;
+    padding: 0 5px;
+  }
+
+  // 表格操作按钮的css
+  .avue-crud__menu {
+    // padding: 10px;
+    margin-bottom: 0;
+
+    .el-button.is-text {
+      height: 26px !important;
+      padding: 0;
+    }
+
+    .el-button.is-link {
+      height: 26px !important;
+      padding: 0;
+    }
+
+    .el-button > span {
+      margin: 0 5px;
+    }
+  }
+
+  .avue-crud__tip {
+    color: var(--el-color-primary);
+    border-radius: 0;
+  }
+
+  .avue-crud__header {
+    // padding-right: 20px;
+    // padding-left: 10px;
+    padding-bottom: 15px;
+    margin-bottom: 0;
+  }
+}
+
+// 弹窗表格label文字
+.avue-form {
+  .el-form-item--default .el-form-item__label {
+    align-items: center !important;
+    padding-left: 10px !important;
+  }
+}
+
+.avue-crud,
+.avue-crud .el-card:not(.avue-crud__search, .avue-crud__pagination),
+.avue-crud--card .el-card:not(.avue-crud__search, .avue-crud__pagination) {
+  overflow: auto;
+}
+
+.avue-crud--card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  // 不包括搜索栏
+  .el-card:not(.avue-crud__search, .avue-crud__pagination) {
+    flex-grow: 1;
+    height: 100%;
+    // background: #f6f8f9;
+    background: #fff;
+    border-radius: 0 !important;
+  }
+
+  .el-card__body {
+    border-radius: 0 !important;
+  }
+
+  .el-card + .el-card {
+    margin-top: 6px !important;
+  }
+
+  // 搜索栏
+  .avue-crud__search {
+    padding-top: 10px;
+    background: #fff;
+  }
+
+  // 分页
+  .avue-crud__pagination {
+    flex-grow: 1;
+    height: auto;
+    padding: 0 20px 15px;
+    overflow: hidden;
+    background: #fff;
+
+    .el-pagination {
+      justify-content: flex-start;
+
+      // min-height: 50px !important;
+    }
+  }
+
+  // 图片
+  .avue-crud__img {
+    display: flex;
+    justify-content: center;
+
+    img {
+      margin-right: 0 !important;
+    }
+  }
+}
+
+.avue-crud .avue-crud__search,
+.avue-crud--card .avue-crud__search {
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+// tabs
+.avue-form__tabs {
+  margin-bottom: 20px;
+}
+
+.avue--detail .el-form-item__label {
+  padding-left: 8px !important;
+}
+
+// 弹窗表格详情label文字
+.avue--detail {
+  .el-form-item.is-required:not(.is-no-asterisk).asterisk-left
+    > .el-form-item__label::after {
+    width: 0 !important;
+    content: "" !important;
+  }
+}
+
+
+/* Avue 输入框圆角样式 */
+.avue-input {
+  .el-input__wrapper {
+    border-radius: 8px !important;
+  }
+}
+
+.avue-select {
+  .el-select__wrapper {
+    border-radius: 8px !important;
+  }
+}
+
+.avue-textarea {
+  .el-textarea__inner {
+    border-radius: 8px !important;
+  }
+}

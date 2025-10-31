@@ -1,0 +1,17 @@
+{
+"id": "Id",
+"firstGroup": "First Group",
+"leaderName": "Leader Name",
+"leaderPosition": "Leader Position",
+"roomNumber": "Room Number",
+"roomArea": "Room Area",
+"modify": "Modify",
+"roomAddress": "Room Address",
+"reason": "Reason",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"tenantId": "Tenant Id",
+"delFlag": "Del Flag"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "Id",
+  "productCode": "Product Code",
+  "productName": "Product Name",
+  "productType": "Product Type",
+  "standardPrice": "Standard Price",
+  "dept": "Dept",
+  "productStatus": "Product Status",
+  "warrantyPeriod": "Warranty Period",
+  "description": "Description",
+  "sortOrder": "Sort Order",
+  "creatorId": "Creator Id",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "delFlag": "Del Flag",
+  "ownerUserId": "Owner User Id",
+  "remark": "Remark",
+  "file": "File",
+  "developmentType": "Development Type"
+}

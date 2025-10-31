@@ -1,0 +1,13 @@
+{
+  "config": "Email configuration",
+  "content": "content",
+  "enterTargetEmail": "Please enter the target email address",
+  "enterValidEmail": "Please input the correct email address",
+  "mailSmtpHost": "mailSmtpHost",
+  "mailSmtpPassword": "mailSmtpPassword",
+  "mailSmtpUsername": "mailSmtpUsername",
+  "sendSuccess": "Sent successfully",
+  "sendTo": "send to",
+  "siteName": "siteName",
+  "subject": "theme"
+}

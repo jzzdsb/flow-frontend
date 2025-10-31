@@ -1,0 +1,18 @@
+{
+  "createBy": "Create By",
+  "createId": "Create Id",
+  "createTime": "Create Time",
+  "exception": "Exception",
+  "id": "ID",
+  "method": "Method",
+  "params": "Params",
+  "remoteAddr": "Remote Addr",
+  "requestUri": "Request Uri",
+  "serviceId": "Service Id",
+  "tenantId": "Tenant Id",
+  "time": "Time",
+  "title": "Title",
+  "type": "Type",
+  "updateTime": "Update Time",
+  "userAgent": "User Agent"
+}

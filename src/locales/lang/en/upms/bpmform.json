@@ -1,0 +1,13 @@
+{
+  "id": "Id",
+  "name": "Name",
+  "formCategoryId": "Form Category Id",
+  "status": "Status",
+  "conf": "Conf",
+  "fields": "Fields",
+  "remark": "Remark",
+  "tenantId": "Tenant Id",
+  "delFlag": "Del Flag",
+  "createTime": "Create Time",
+  "updateTime": "Update Time"
+  }

@@ -1,0 +1,8 @@
+{
+  "pureCollect": "collect",
+  "pureDragSort": "(can be sorted by dragging)",
+  "pureEmpty": "No search results yet",
+  "pureHistory": "search history",
+  "purePlaceholder": "Search menu (supports Pinyin search)",
+  "pureTotal": "common"
+}

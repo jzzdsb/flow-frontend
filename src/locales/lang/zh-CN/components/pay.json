@@ -1,0 +1,10 @@
+{
+  "alipay": "支付宝",
+  "pay": "支付",
+  "payTip": "付款成功后关闭弹窗会自动刷新页面",
+  "pleasePay": "请支付",
+  "selectPayment": "选择付款方式",
+  "selectPaymentTip": "请选择其他支付方法",
+  "wechat": "微信",
+  "yuan": "元"
+}

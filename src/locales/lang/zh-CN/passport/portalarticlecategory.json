@@ -1,0 +1,13 @@
+{
+  "id": "主键",
+  "delFlag": "逻辑删除标记",
+  "sort": "排序",
+  "name": "栏目名称",
+  "type": "栏目类型",
+  "source1": "来源1",
+  "source2": "来源2",
+  "createId": "创建人",
+  "updateId": "最后修改人",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间"
+}

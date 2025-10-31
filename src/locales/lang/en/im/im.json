@@ -1,0 +1,14 @@
+{
+  "chat": "Customer service chat",
+  "connectFail": "Connection failed",
+  "inputContent": "Enter text content",
+  "inputSearch": "Enter nickname to search",
+  "notChatAccount": "The current user is not a customer service account",
+  "pinned": "pin to top",
+  "reconnect": "Reconnect immediately",
+  "send": "send",
+  "sending": "Sending",
+  "unpinned": "Unpin",
+  "商品": "commodity",
+  "订单": "Order"
+}

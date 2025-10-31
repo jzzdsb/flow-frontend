@@ -1,0 +1,18 @@
+{
+  "id": "Id",
+  "creatorId": "Creator Id",
+  "createTime": "Create Time",
+  "updaterId": "Updater Id",
+  "updateTime": "Update Time",
+  "delFlag": "Del Flag",
+  "remark": "Remark",
+  "pmProjectId": "Pm Project Id",
+  "advanceStatus": "Advance Status",
+  "projectBudget": "Project Budget",
+  "approvalStatus": "Approval Status",
+  "submitTime": "Submit Time",
+  "approvalTime": "Approval Time",
+  "organId": "Organ Id",
+  "submitBy": "Submit By",
+  "submitName": "Submit Name"
+}

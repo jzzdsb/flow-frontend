@@ -1,0 +1,9 @@
+{
+  "createTime": "创建时间",
+  "id": "ID",
+  "message": "内容",
+  "stack": "错误堆栈",
+  "time": "时间",
+  "updateTime": "最后更新时间",
+  "url": "地址"
+}

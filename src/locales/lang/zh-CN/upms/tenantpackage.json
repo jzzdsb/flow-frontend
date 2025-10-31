@@ -1,0 +1,14 @@
+{
+  "createTime": "创建时间",
+  "description": "描述",
+  "id": "主键",
+  "mallMode": "商城模式",
+  "name": "套餐名称",
+  "updateTime": "更新",
+  "roleSet": "分配权限",
+  "packageMenuPermissions": "套餐菜单权限",
+  "packageFeeConfiguration": "套餐费用配置",
+  "packageFee": "套餐费用",
+  "singleStoreMode": "单店模式",
+  "multiStoreMode": "多店模式"
+}

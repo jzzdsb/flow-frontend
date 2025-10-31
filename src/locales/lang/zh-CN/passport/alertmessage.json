@@ -1,0 +1,12 @@
+{
+  "id": "主键",
+  "riskType": "风险类型",
+  "orgId": "监管企业",
+  "gzOrgId": "所属国资集团",
+  "warningLevel": "预警级别",
+  "riskMatter": "风险预警事项",
+  "riskContent": "风险描述",
+  "warningTime": "预警时间",
+  "createTime": "数据创建时间",
+  "warningAnalyse": "预警分析"
+}

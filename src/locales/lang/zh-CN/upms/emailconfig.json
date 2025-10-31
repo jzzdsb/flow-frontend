@@ -1,0 +1,13 @@
+{
+  "mailSmtpHost": "mailSmtpHost",
+  "mailSmtpPassword": "mailSmtpPassword",
+  "mailSmtpUsername": "mailSmtpUsername",
+  "siteName": "siteName",
+  "config": "邮箱配置",
+  "sendTo": "发送到",
+  "enterTargetEmail": "请输入目标邮箱",
+  "enterValidEmail": "请输入正确的邮箱地址",
+  "subject": "主题",
+  "content": "内容",
+  "sendSuccess": "发送成功"
+}

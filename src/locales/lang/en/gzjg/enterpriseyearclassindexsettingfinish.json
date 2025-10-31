@@ -1,0 +1,15 @@
+{
+"id": "Id",
+"indexId": "Index Id",
+"finishDataId": "Finish Data Id",
+"targetValue": "Target Value",
+"finishValue": "Finish Value",
+"finishRate": "Finish Rate",
+"url": "Url",
+"createId": "Create Id",
+"createTime": "Create Time",
+"updateId": "Update Id",
+"updateTime": "Update Time",
+"delFlag": "Del Flag",
+"tenantId": "Tenant Id"
+}

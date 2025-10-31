@@ -1,0 +1,8 @@
+{
+  "config": "Text editor configuration",
+  "createTime": "Create Time",
+  "editorType": "Editor Type",
+  "id": "ID",
+  "tenantId": "Tenant Id",
+  "updateTime": "Update Time"
+}

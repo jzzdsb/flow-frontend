@@ -1,0 +1,18 @@
+{
+  "id": "主键",
+  "delFlag": "删除状态",
+  "enable": "发布",
+  "enableTime": "发布时间",
+  "picUrl": "文章图片",
+  "jumpUrl": "文章地址",
+  "articleCategory": "发布栏目",
+  "authorName": "作者",
+  "articleTitle": "文章标题",
+  "articleIntroduction": "文章简介",
+  "articleContent": "文章内容",
+  "originalUrl": "引用类型",
+  "createId": "创建人",
+  "updateId": "最后修改人",
+  "createTime": "创建时间",
+  "updateTime": "最后更新时间"
+}

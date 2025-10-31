@@ -1,0 +1,19 @@
+{
+  "id": "id",
+  "termTimeId": "任期",
+  "year": "年度",
+  "type": "数据类型",
+  "companyType": "企业类型",
+  "firstLevel": "一级指标",
+  "isSecond": "是否是二级指标",
+  "secondLevel": "二级指标",
+  "sort": "排序",
+  "weightValue": "权重值",
+  "remark": "备注",
+  "createId": "创建者",
+  "createTime": "创建时间",
+  "updateId": "修改者",
+  "updateTime": "修改时间",
+  "delFlag": "是否删除",
+  "tenantId": "租户id"
+}

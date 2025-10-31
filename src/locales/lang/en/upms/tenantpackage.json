@@ -1,0 +1,14 @@
+{
+  "createTime": "Create Time",
+  "description": "Description",
+  "id": "ID",
+  "mallMode": "Mall Mode",
+  "multiStoreMode": "Multi-store model",
+  "name": "Name",
+  "packageFee": "Package fee",
+  "packageFeeConfiguration": "Package fee configuration",
+  "packageMenuPermissions": "Package menu permissions",
+  "roleSet": "assign permissions",
+  "singleStoreMode": "Single store model",
+  "updateTime": "Update Time"
+}

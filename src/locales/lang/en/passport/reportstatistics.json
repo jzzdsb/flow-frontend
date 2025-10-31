@@ -1,0 +1,14 @@
+{
+  "id": "Id",
+  "systemName": "System Name",
+  "tableName": "Table Name",
+  "reportFields": "Report Fields",
+  "reportSize": "Report Size",
+  "enterpriseName": "Enterprise Name",
+  "reportTime": "Report Time",
+  "reportCount": "Report Count",
+  "operationType": "Operation Type",
+  "allFields": "All Fields",
+  "allSize": "All Size",
+  "fieldsRatio": "Fields Ratio"
+}

@@ -1,0 +1,18 @@
+{
+"id": "Id",
+"delFlag": "Del Flag",
+"enable": "Enable",
+"enableTime": "Enable Time",
+"picUrl": "Pic Url",
+  "jumpUrl": "Jump Url",
+"articleCategory": "Article Category",
+"authorName": "Author Name",
+"articleTitle": "Article Title",
+"articleIntroduction": "Article Introduction",
+"articleContent": "Article Content",
+"originalUrl": "Original Url",
+"createId": "Create Id",
+"updateId": "Update Id",
+"createTime": "Create Time",
+"updateTime": "Update Time"
+}

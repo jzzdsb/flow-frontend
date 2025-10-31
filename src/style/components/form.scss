@@ -1,0 +1,85 @@
+/* 现代化表单样式 */
+.form-modern {
+  .el-form-item {
+    margin-bottom: var(--space-lg);
+
+    .el-form-item__label {
+      font-weight: var(--font-medium);
+      color: var(--gray-700);
+      margin-bottom: var(--space-xs);
+    }
+  }
+
+  .el-input {
+    .el-input__wrapper {
+      border-radius: var(--radius-lg);
+      border: 2px solid var(--gray-200);
+      transition: all 0.2s ease;
+      box-shadow: none;
+
+      &:hover {
+        border-color: var(--primary-300);
+      }
+
+      &.is-focus {
+        border-color: var(--primary-500);
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+      }
+    }
+
+    .el-input__inner {
+      padding: var(--space-sm) var(--space-md);
+      font-size: var(--text-base);
+
+      &::placeholder {
+        color: var(--gray-400);
+      }
+    }
+  }
+
+  .el-select {
+    .el-select__wrapper {
+      border-radius: var(--radius-lg);
+      border: 2px solid var(--gray-200);
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: var(--primary-300);
+      }
+
+      &.is-focus {
+        border-color: var(--primary-500);
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+      }
+    }
+  }
+}
+
+/* 浮动标签效果 */
+.floating-label {
+  position: relative;
+
+  .el-input__inner {
+    padding-top: 1.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .floating-label-text {
+    position: absolute;
+    left: var(--space-md);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray-400);
+    transition: all 0.2s ease;
+    pointer-events: none;
+    background: white;
+    padding: 0 4px;
+  }
+
+  &.is-focus .floating-label-text,
+  &.has-value .floating-label-text {
+    top: 0;
+    font-size: var(--text-xs);
+    color: var(--primary-600);
+  }
+}
